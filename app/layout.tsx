@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import localFont from 'next/font/local';
-import Navbar from '@/components/navigation/navbar';
 import ThemeProvider from '@/context/Theme';
+import { Toaster } from '@/components/ui/sonner';
 
 const inter = localFont({
   src: '../public/fonts/Inter.ttf',
@@ -46,9 +46,17 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Navbar />
           {children}
         </ThemeProvider>
+
+        <Toaster 
+          position='top-center'
+          toastOptions={{
+            classNames : {
+              error : 'bg-red-600! text-white!'
+            }
+          }}
+        />
       </body>
     </html>
   );

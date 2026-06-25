@@ -7,7 +7,7 @@ const AuthLayout = ({ children }: { children: ReactNode }) => {
   return (
     <main>
       <Navbar />
-      <section className="flex min-h-screen items-center justify-center bg-auth-light dark:bg-auth-dark bg-cover bg-center bg-no-repeat px-4 py-10">
+      <section className="flex min-h-screen items-center justify-center bg-auth-light dark:bg-auth-dark bg-cover bg-center bg-no-repeat px-4 py-40">
         <div className="light-border background-light800_dark200 shadow-light100_dark100 min-w-full rounded-[10px] border px-4 sm:px-8 py-10 shadow-md sm:min-w-130">
           <div className="flex items-center justify-between gap-2">
             <div className="space-y-2.5">

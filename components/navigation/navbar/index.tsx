@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
 import Theme from './Theme';
+import MobileNavigation from './MobileNavigation';
 
 const Navbar = () => {
   return (
@@ -16,7 +17,8 @@ const Navbar = () => {
         />
 
         <p className="">
-          Stack<span className="text-primary-500 dark:text-primary-100 font-semibold">Underflow</span>
+          Stack
+          <span className="text-primary-500 dark:text-primary-100 font-semibold">Underflow</span>
         </p>
       </Link>
 
@@ -24,6 +26,7 @@ const Navbar = () => {
 
       <div className="flex-between gap-5">
         <Theme />
+        <MobileNavigation />
       </div>
     </nav>
   );

@@ -39,6 +39,14 @@ export default function RootLayout({
       className={`${inter.variable} ${inter.className} ${spaceGrotesk.variable} h-full antialiased`}
       suppressHydrationWarning
     >
+      <head>
+        <link
+          rel="stylesheet"
+          type="text/css"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+        />
+      </head>
+
       <body className="min-h-full flex flex-col">
         <ThemeProvider
           attribute="class"
@@ -49,12 +57,12 @@ export default function RootLayout({
           {children}
         </ThemeProvider>
 
-        <Toaster 
-          position='top-center'
+        <Toaster
+          position="top-center"
           toastOptions={{
-            classNames : {
-              error : 'bg-red-600! text-white!'
-            }
+            classNames: {
+              error: 'bg-red-600! text-white!',
+            },
           }}
         />
       </body>

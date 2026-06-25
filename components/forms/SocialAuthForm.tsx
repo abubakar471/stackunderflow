@@ -5,6 +5,7 @@ import { Button } from '../ui/button';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
+// imported signIn from next-auth/react instead of @/auth because it is the client side wrapper and here we are using the sigIn in the client component, we use signIn from @/auth in the server side.
 import { signIn } from 'next-auth/react';
 import ROUTES from '@/constants/routes';
 

@@ -12,8 +12,8 @@
 
   --color-dark-100: #000000;
   --color-dark-200: #0a0a0a;
-  --color-dark-300: #151821;
-  --color-dark-400: #0a0a0a;
+  --color-dark-300: #212020;
+  --color-dark-400: #0f0f0f;
   --color-dark-500: #101012;
 
   --color-light-400: #858ead;
@@ -274,7 +274,7 @@
 }
 
 @utility primary-gradient {
-  background: linear-gradient(129deg, #ff7000 0%, #e2995f 100%);
+  background: linear-gradient(129deg, #d6ff62 0%, #d6ff62 100%);
 }
 
 @utility dark-gradient {
@@ -287,7 +287,7 @@
 }
 
 @utility primary-text-gradient {
-  background: linear-gradient(129deg, #ff7000 0%, #e2995f 100%);
+  background: linear-gradient(129deg, #d6ff62 0%, #96bc21 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
